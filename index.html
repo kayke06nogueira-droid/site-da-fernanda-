@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>By Pamella</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap e ícones -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        :root {
+            --dourado: #D4AF37;
+            --preto: #000000;
+            --branco: #ffffff;
+        }
+
+        body {
+            font-size: 1rem;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--preto);
+            color: var(--branco);
+        }
+
+        header {
+            background-color: var(--preto);
+            border-bottom: 1px solid var(--dourado);
+        }
+
+        .nav-link {
+            color: var(--dourado);
+            font-weight: 600;
+        }
+
+        .inicio-fundo {  
+            background-color: var(--preto);
+            width: 100%;
+            height: 700px;
+            padding: 30px;
+            margin: 0 auto;
+            border: 1px solid var(--dourado);
+        }
+
+        .img-inicio {
+            position: absolute;
+            right: 0;
+            top: 18rem;
+            width: 22rem;   /* ✅ reduzido de 45rem para 22rem */
+            height: auto;
+            border: 2px solid var(--dourado);
+        }
+
+        .botao-inicio {
+            background-color: var(--dourado);
+            border-radius: 30px;
+            border: none;
+            width: 14em;
+            height: 3em;
+            color: var(--preto);
+            font-weight: bold;
+        }
+
+        .display-4 {
+            color: var(--dourado);
+            font-family: 'Playfair Display', serif;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+            font-weight: 700;
+            color: var(--dourado);
+        }
+
+        #tropicalia {
+            background: none;
+            border-left: 3px solid var(--dourado);
+            border-right: 3px solid var(--dourado);
+            padding: 3rem 0;
+        }
+
+        #galeria {
+            background-color: var(--preto);
+        }
+
+        #contato {
+            background-color: var(--preto);
+            padding: 4rem 0;
+        }
+
+        .formulario {
+            background-color: var(--preto);
+            padding: 2rem;
+            border-radius: 10px;
+            border: 1px solid var(--dourado);
+            color: var(--branco);
+        }
+
+        .formulario button {
+            background-color: var(--dourado);
+            border: none;
+            font-weight: bold;
+            color: var(--preto);
+        }
+
+        .form-control {
+            background-color: #111;
+            border: 1px solid var(--dourado);
+            color: var(--branco);
+        }
+
+        footer {
+            background-color: var(--preto);
+            color: var(--branco);
+            border-top: 1px solid var(--dourado);
+        }
+
+        footer i {
+            color: var(--dourado);
+            font-size: 1.5rem;
+            margin: 0 5px;
+        }
+
+        /* Acessibilidade */
+        .menu-acessibilidade{
+            position: fixed;
+            top:2rem;
+            right:20px;
+            z-index: 1000;
+        }
+
+        .rotacao-botao{
+            transform: rotate(-90deg);
+            transform-origin: right center;
+        }
+
+        .opcoes-acessibilidade{
+            margin-top:10px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .opcoes-acessibilidade button{
+            margin-bottom: 5px;
+        }
+
+        .apresenta-lista{
+            display: none;
+        }
+
+        .alto-contraste{
+            background-color: var(--branco);
+            color: var(--preto);
+        }
+
+        .alto-contraste header,
+        .alto-contraste footer,
+        .alto-contraste .formulario{
+            background-color: var(--branco);
+            color: var(--preto);
+        }
+
+        .alto-contraste .nav-link{
+            color: var(--preto);
+        }
+
+        .alto-contraste .botao-inicio,
+        .alto-contraste .formulario button,
+        .alto-contraste .btn-primary{
+            background-color: var(--preto);
+            color: var(--branco)
+        }
+    </style>
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <h1 class="text-uppercase fw-bold" style="color:var(--dourado)">By Pamella</h1>
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade"> 
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="diminuir o tamanho da fonte">A-</button>
+                    <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alterna o contraste de cores"> <i class="bi bi-shadows"></i></button>         
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 fw-bold">Bem-vinda ao estilo By Pamella</h1>
+                    <a href="#tropicalia" class="btn btn-primary btn-lg botao-inicio fw-semibold">Explorar</a>
+                </div>
+                <img src="https://i.pinimg.com/736x/36/47/e3/3647e3c9cb704f132dacd90b33685fd8.jpg" alt="Modelo em estilo fashion elegante" class="img-fluid img-inicio">
+            </div>
+        </section>
+
+        <section id="tropicalia" class="my-5 pt-6 secao-tropicalia" tabindex="0" aria-label="Seção explicativa sobre a marca">
+            <div class="container d-flex align-items-center ">
+                <div class="col-5">
+                    <h2>Sobre By Pamella</h2>
+                    <p class="p-2">By Pamella é um conceito que une sofisticação, autenticidade e elegância. Inspirada no luxo minimalista, sua estética valoriza contrastes entre o preto profundo e o dourado intenso, criando uma identidade visual que transmite força, glamour e personalidade.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-3 mt-3">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="https://caras.com.br/media/uploads/2024/11/pamella.jpg" class="img-fluid rounded-5 border border-warning" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://pbs.twimg.com/profile_images/1571876318798553088/Cu8urcZy_400x400.jpg" class="img-fluid rounded-5 border border-warning" loading="lazy">
+                    </div>
+                </div>
+                <div class="row mt-4 justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="https://cdn.iset.io/assets/72731/produtos/147/7898724571158-2.jpg" class="img-fluid rounded-5 border border-warning" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://www.todateen.com.br/wp-content/uploads/2024/06/TODATEEN-TEMPLATE-COLORIDO-29.jpg" class="img-fluid rounded-5 border border-warning" loading="lazy">
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center p-3 fst-italic">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-tiktok"></i>
+        <p class="mt-3">Desenvolvido para o tema By Pamella ✨</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            const botaoDeAcessibilidade = document.getElementById('botao-acessibilidade')
+            const opcoesDeAcessibilidade = document.getElementById('opcoes-acessibilidade')
+
+            botaoDeAcessibilidade.addEventListener('click', function (){
+                botaoDeAcessibilidade.classList.toggle('rotacao-botao');
+                opcoesDeAcessibilidade.classList.toggle('apresenta-lista')
+                const botaoSelecionado = botaoDeAcessibilidade.getAttribute('aria-expanded') === 'true';
+                botaoDeAcessibilidade.setAttribute('aria-expanded', !botaoSelecionado)
+<!-- partial -->
+  
+</body>
+</html>
